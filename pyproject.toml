@@ -1,0 +1,12 @@
+[project]
+name = "flight-analysis2"
+version = "0.1.0"
+description = "Download aircraft traces and analyze flight times and climb performance."
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.10.6",
+    "numpy>=2.3.3",
+    "pandas>=2.3.2",
+    "requests>=2.32.5",
+    "urllib3>=1.26",
+]
